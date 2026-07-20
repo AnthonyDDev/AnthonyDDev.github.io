@@ -1,324 +1,207 @@
 <!DOCTYPE html>
-
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Welcome To My Portfolio</title>
-    
-    <!--link to fontawesome-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
-          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
-          crossorigin="anonymous" referrerpolicy="no-referrer" />
-   
-    <!--Link to CSS File-->
-    <link href="styles.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Anthony DiMeo is a senior technical customer success leader and developer focused on customer growth, product adoption, and thoughtful digital experiences.">
+    <meta name="theme-color" content="#070a0f">
+    <title>Anthony DiMeo | Technical Customer Success &amp; Development</title>
 
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
+<body data-page="home">
+     <div id="nav-placeholder"></div>
+     
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-
-    <nav class="navbar">
-
-        <a href="#home" class="logo"> ADDev & CSM</a>
-
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#CSM">CSM Work</a></li>
-            <li><a href="#SEO/SEM">SEO/SEM</a></li>
-            <li><a href="#Dev">Dev Projects</a></li>
-            <li><a href="#Contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <!--Hero Section-->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm <span> Anthony D</span><br>Senior CSM</h1>
-            <p>Wide range of client portfolio experience from SMB to Enterprise Clients.</p>
-            <a href="#contact" class="cta-button">Let's Connect</a>
-        </div>
-
-       <!-- <div class="hero-image">
-            <img src="portfolioweb.png" alt="Profile" class="profile-img"/>
-        </div>-->
-
-        <div class="profile-container">
-            <div class="profile-border"></div>
-            <div class="tech-icons">
-                <!--<i class="fa-solid fa-book"></i>
-                <i class="fa-brands fa-react"></i>
-                <i class="fa-solid fa-circle-user"></i>
-                <i class="fa-solid fa-chart-line"></i>-->
-                <!--<i class="fa-solid fa-book" style="top: 0; left: 50%; transform: translateX(-50%);"></i>
-                <i class="fa-brands fa-react" style="top: 50%; right: 0; transform: translateY(-50%);"></i>
-                <i class="fa-solid fa-circle-user" style="bottom: 0; left: 50%; transform: translateX(-50%);"></i>
-                <i class="fa-solid fa-chart-line" style="top: 50%; left: 0; transform: translateY(-50%);"></i>-->
-            </div>
-            <img src="portfolioweb.png" alt="portfolio pic" width="300px" class="profile-pic"/>
-        </div>
-
-    </section>
-
-    <!--CSM Work Section-->
-    <section id="csm" class="csm">
-        <h2>Senior Customer Success Management Expertise</h2>
-    <div class="csm-grid">
-        <div class="csm-card">
-            <i class="fa-solid fa-money-check-dollar"></i>
-            <h3>$12 Million Annual Recurring Revenue Champion</h3>
-            <p>Expertise Managing a $10 Million portfolio and expanding
-            that Total Revenue Growth to $12 Million through client adoption.</p>
-        </div>
-        <div class="csm-card">
-            <i class="fa-solid fa-users-rectangle"></i>
-            <h3>SMB > Enterprise > Board/Stakeholder's</h3>
-            <p>Proven success managing portfolios ranging from small SMB accounts to larger High ARR Enterprise accounts.</p>
-            <p>Built trust as an advisor to many Stakeholder and C-Suite clients.</p>
-        </div>
-        <div class="csm-card">
-            <i class="fa-solid fa-book"></i>
-            <h3>Customer Success Vectors</h3>
-            <p>Customer Success Strategy, Customer Retention, Customer Expansion, Customer Advocacy, Customer Onboarding, Customer Training, Customer Support, Customer Feedback Analysis, Customer Health Scoring, Customer Journey Mapping.</p>
-        </div>
+    <div class="ambient-scene" aria-hidden="true">
+        <div class="ambient-grid parallax-layer" data-depth="0.035"></div>
+        <div class="ambient-orb ambient-orb--one parallax-layer" data-depth="0.08"></div>
+        <div class="ambient-orb ambient-orb--two parallax-layer" data-depth="-0.045"></div>
     </div>
-              </section>
+<!--
+    <header class="site-header">
+        <nav class="navbar shell" aria-label="Primary navigation">
+            <a class="logo" href="index.html#home" aria-label="Anthony DiMeo home">
+                <span class="logo-mark" aria-hidden="true">AD</span>
+                <span class="logo-copy">Anthony DiMeo<small>CSM · DEV</small></span>
+            </a>
 
-              <section id="about" class="about">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                    <p>Senior Technical Customer Success Leader with 9 years of experience in SaaS and technology, 
-                        including 6+ years in Customer Success Management. Proven track record of scaling 
-                        high-value accounts, accelerating product adoption, and maximizing customer lifetime 
-                        value. Successfully managed 120+ accounts and $10M+ ARR portfolios while achieving 
-                        99.6% retention and generating $300K+ in expansion revenue within 12 months.</p>
-                        <p>I host a combination of deep SaaS expertise, customer advocacy, strategic negotiation, 
-                        AI innovation, cybersecurity acumen, and technical fluency to deliver measurable 
-                        business impact. Known for driving adata-driven, cross-functional approach that 
-                        transforms customer insights into accelerated growth, stronger partnerships, and 
-                        revenue-generating outcomes.</p>
-                            <p>Other Skills include SEM, SEO, UI/UX, Product Management, 
-                            Program Success, Customer Experience, Sales, and Full Stack Development.</p>
-                    </div>
-                
-                <div class="skills">
-                    <div class="skill-item">
-                        <div class="skill-name">
-                        <span>Enterprise Account Management</span>
-                        <span>95%</span>
-                    </div>
-                    <div class="skill-bar">
-                        <div class="skill-progress" style="width: 95%;">
-                        </div>
-                    </div>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+                <span></span><span></span>
+            </button>
 
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Onboarding</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 90%;">
-                            </div>
-                        </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a class="is-active" href="index.html#home">Home</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="dev-work.html">Dev Work</a></li>
+                <li><a class="nav-cta" href="#contact">Let’s talk</a></li>
+            </ul>
+        </nav>
+    </header>
+-->
+    <main id="main-content">
+        <section class="hero shell" id="home">
+            <div class="hero-copy" data-reveal>
+                <p class="eyebrow"><span></span> Senior technical customer success leader + developer</p>
+                <h1>I connect <em>people, product,</em> and technology to create measurable growth.</h1>
+                <p class="hero-summary">I help complex SaaS products become clear, valuable, and indispensable—combining enterprise customer strategy with hands-on technical execution.</p>
+
+                <div class="hero-actions">
+                    <a class="button button--primary" href="dev-work.html">
+                        Explore my work <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="button button--ghost" href="#contact">Start a conversation</a>
+                </div>
+
+                <dl class="hero-proof">
+                    <div><dt>$12M+</dt><dd>ARR influenced</dd></div>
+                    <div><dt>99.6%</dt><dd>Retention achieved</dd></div>
+                    <div><dt>120+</dt><dd>Accounts managed</dd></div>
+                </dl>
+            </div>
+
+            <div class="portrait-stage" data-reveal data-reveal-delay="140">
+                <div class="portrait-orbit portrait-orbit--outer" aria-hidden="true"><i></i><i></i></div>
+                <div class="portrait-orbit portrait-orbit--inner" aria-hidden="true"><i></i></div>
+                <div class="portrait-glow" aria-hidden="true"></div>
+
+                <figure class="portrait-card">
+                    <div class="portrait-frame">
+                        <img src="portfolioweb.png" alt="Anthony DiMeo" width="700" height="700" fetchpriority="high">
+                        <div class="portrait-scan" aria-hidden="true"></div>
                     </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Strategic Planning</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Churn Reduction</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Cross Functional Alignment</span>
-                            <span>87%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Change Management</span>
-                            <span>84%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Cybersecurity Fundamentals</span>
-                            <span>81%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>UI/UX Design</span>
-                            <span>98%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>Full Stack Development</span>
-                            <span>70%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>SEO (Search Engine Optimization)</span>
-                            <span>89%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-name">
-                            <span>SEM (Search Engine Marketing)</span>
-                            <span>67%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%;">
-                            </div>
-                        </div>
+                    <figcaption>
+                        <span class="availability-dot" aria-hidden="true"></span>
+                        Orlando, Florida <b>·</b> Building at the intersection of customer and code
+                    </figcaption>
+                </figure>
+
+                <span class="orbit-label orbit-label--one"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Customer growth</span>
+                <span class="orbit-label orbit-label--two"><i class="fa-solid fa-code" aria-hidden="true"></i> Full-stack</span>
+                <span class="orbit-label orbit-label--three"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Product UX</span>
+            </div>
+
+            <a class="scroll-cue" href="#impact" aria-label="Scroll to impact section"><span></span> Scroll to explore</a>
+        </section>
+
+        <section class="section shell" id="impact">
+            <div class="section-heading" data-reveal>
+                <p class="eyebrow"><span></span> Selected impact</p>
+                <h2>Outcomes before buzzwords.</h2>
+                <p>I work across the customer lifecycle, product experience, and technical delivery—with results that can be measured.</p>
+            </div>
+
+            <div class="metric-grid">
+                <article class="metric-card spotlight-card" data-reveal>
+                    <span class="metric-index">01</span>
+                    <strong class="metric-value" data-count="12" data-prefix="$" data-suffix="M+">$12M+</strong>
+                    <h3>Revenue portfolio leadership</h3>
+                    <p>Managed and expanded a high-value SaaS portfolio through adoption strategy, executive alignment, and proactive risk management.</p>
+                </article>
+                <article class="metric-card spotlight-card" data-reveal data-reveal-delay="90">
+                    <span class="metric-index">02</span>
+                    <strong class="metric-value" data-count="99.6" data-suffix="%" data-decimals="1">99.6%</strong>
+                    <h3>Customer retention</h3>
+                    <p>Built durable customer relationships through health scoring, value realization, and clear success plans tied to business outcomes.</p>
+                </article>
+                <article class="metric-card spotlight-card" data-reveal data-reveal-delay="180">
+                    <span class="metric-index">03</span>
+                    <strong class="metric-value" data-count="347" data-prefix="+" data-suffix="%">+347%</strong>
+                    <h3>Mobile lead growth</h3>
+                    <p>Identified a customer-facing UX problem, built the solution, and partnered with Product to move it into the release cycle.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--split" id="about">
+            <div class="shell about-layout">
+                <div class="about-intro" data-reveal>
+                    <p class="eyebrow"><span></span> How I work</p>
+                    <h2>Strategic enough for the boardroom. Technical enough to build the solution.</h2>
+                    <p>I bring 15+ years in technology and 6+ years in Customer Success Management to the same table. My strength is translating between customer goals, product constraints, data, and engineering—then creating forward motion.</p>
+                    <a class="text-link" href="dev-work.html">See how that translates into projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+
+                <div class="capability-stack" data-reveal data-reveal-delay="120">
+                    <article>
+                        <span>01</span>
+                        <div><h3>Customer strategy</h3><p>Enterprise portfolios, executive relationships, renewals, expansion, QBRs, health scoring, and lifecycle design.</p></div>
+                    </article>
+                    <article>
+                        <span>02</span>
+                        <div><h3>Product + experience</h3><p>Voice of customer, adoption, UI/UX, workflow mapping, product feedback loops, and cross-functional leadership.</p></div>
+                    </article>
+                    <article>
+                        <span>03</span>
+                        <div><h3>Technical execution</h3><p>HTML, CSS, JavaScript, APIs, analytics, automation, SEO/SEM, and full-stack development foundations.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section shell work-preview" id="work">
+            <div class="section-heading section-heading--row" data-reveal>
+                <div>
+                    <p class="eyebrow"><span></span> Work preview</p>
+                    <h2>Where strategy becomes something real.</h2>
+                </div>
+                <a class="button button--ghost" href="dev-work.html">View all work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="preview-grid">
+                <a class="preview-card spotlight-card" href="dev-work.html#development" data-reveal>
+                    <span class="preview-number">01 / Development</span>
+                    <h3>Commerce and web experiences</h3>
+                    <p>Full-stack concepts, API integrations, WordPress builds, and responsive front-end systems.</p>
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a class="preview-card spotlight-card" href="dev-work.html#product" data-reveal data-reveal-delay="90">
+                    <span class="preview-number">02 / Product UX</span>
+                    <h3>Customer-led product improvements</h3>
+                    <p>Research, interface redesign, event measurement, and solutions built from real customer friction.</p>
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <a class="preview-card spotlight-card" href="dev-work.html#growth" data-reveal data-reveal-delay="180">
+                    <span class="preview-number">03 / Growth</span>
+                    <h3>SEO, GEO, and conversion strategy</h3>
+                    <p>Search visibility, AI search monitoring, behavioral targeting, and measurable lead growth.</p>
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="contact-panel shell" data-reveal>
+                <div>
+                    <p class="eyebrow"><span></span> Let’s build momentum</p>
+                    <h2>Have a complex customer or product challenge?</h2>
+                    <p>I’m always open to thoughtful conversations about Customer Success leadership, product strategy, and development work.</p>
+                </div>
+                <div class="contact-actions">
+                    <a class="button button--primary" href="mailto:adimeocosmo@gmail.com">Email Anthony <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></a>
+                    <div class="social-links" role="group" aria-label="Social links">
+                        <a href="https://github.com/AnthonyDDev" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/anthonydcsm/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
+    </main>
 
-            <!--Projects Section-->
-            <section id="projects" class="projects">
-                <h2 class="section-title">My Projects</h2>
-                <div class="projects-grid">
-                    <!--Card 1-->
-                    <div class="project-card">
-                        <img src="profilepic.png" alt="Stripe.JS Store" height="200px" class="project-img">
-                        <div class="project-info">
-                            <h3 class="project-title">Stripe Node.JS Store Website</h3>
-                            <p class="project-description">A modern e-commerce web platform built with Node.JS 
-                                and Stripe API integration for seamless payment processing.</p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Node.JS</span>
-                                    <span class="tech-tag">e-commerce</span>
-                                    <span class="tech-tag">Stripe API</span>
-                                    <span class="tech-tag">MongoDB</span>
-                                </div>
-                                <div class="project-links">
-                                    <a href="www.github.com" class="project-link">Github</a>
-                                </div>
-                        </div>
-                    </div>
-                    <!--Card 2-->
-                    <div class="project-card">
-                        <img src="profilepic.png" alt="Stripe.JS Store" height="200px" class="project-img">
-                        <div class="project-info">
-                            <h3 class="project-title">SEO Portfolio</h3>
-                            <p class="project-description">Improved website SEO performance by implementing 
-                                on-page optimization strategies with implementation of cutting edge 
-                                SEO, GEO, and AIO practices.</p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">SEO Keyword Optimization</span>
-                                    <span class="tech-tag">AIO Prompt Management</span>
-                                    <span class="tech-tag">Google Search Console</span>
-                                    <span class="tech-tag">Meta & Geo Filtering</span>
-                                </div>
-                                <div class="project-links">
-                                    <a href="https://www.toyotasouth.com/" class="project-link">Toyota South</a>
-                                    <a href="https://www.sutherlinsubaru.com/" class="project-link">Sutherlin Subaru</a>
-                                    <a href="https://www.frasierandgriffin.com/" class="project-link">Frasier & Griffin</a>
-                                </div>
-                        </div>
-                    </div>
-                    <!--Card 3-->
-                    <div class="project-card">
-                        <img src="profilepic.png" alt="Stripe.JS Store" height="200px" class="project-img">
-                        <div class="project-info">
-                            <h3 class="project-title">UI/UX Portfolio</h3>
-                            <p class="project-description">Showcase of UI/UX design projects and case studies demonstrating 
-                                user-centered design principles and interactive prototyping.</p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Minimalistic Design</span>
-                                    <span class="tech-tag">Flowcharts & Prototyping</span>
-                                    <span class="tech-tag">Signals Marketing Campaign Content</span>
-                                    <span class="tech-tag">Behavioral Targeting Content</span>
-                                </div>
-                                <div class="project-links">
-                                    <a href="www.github.com" class="project-link">Github</a>
-                                    
-                                </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="contact" id="contact">
-                <h2 class="section-title">Get In Touch</h2>
-
-                <form class="contact-form">
-                    <div class="form-group">
-                        <label for="name" class="form-label">Name</label>
-                        <input type="text" id="name" placeholder="Your Name" class="form-input" required>
-                    </div>
-                     <div class="form-group">
-                        <label for="email" class="form-label">Email</label>
-                        <input type="email" id="email" placeholder="Email Address" class="form-input" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="phone" class="form-label">Phone</label>
-                        <input type="tel" id="phone" placeholder="Your Phone Number" class="form-input" required>
-                    </div>
-                     <div class="form-group">
-                        <label for="subject" class="form-label">Subject</label>
-                        <input type="text" id="subject" placeholder="Message Subject" class="form-input" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message" class="form-label">Message</label>
-                        <input type="message" id="subject" placeholder="Write Something Here" class="form-textarea" required>
-                    </div>
-
-                        <button type="submit" class="submit-btn">Send Message</button>
-                </form>
-            </section>
-
-    <footer>
-        <div class="social-links">
-            <a href="#"><i class="fa-brands fa-github"></i></a>
-            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-        <p class="copyright">© 2026 Anthony D CSM/DEV Portfolio. All rights reserved.</p>
+    <footer class="site-footer shell">
+        <a class="logo logo--footer" href="#home"><span class="logo-mark" aria-hidden="true">AD</span></a>
+        <p>Customer clarity. Product momentum. Technical execution.</p>
+        <p>© <span data-current-year>2026</span> Anthony DiMeo</p>
     </footer>
 
-    <!--Link to JS file-->
-    <script src="script.js"></script>
-    </div>
+    <script src="scripts.js"></script>
 </body>
 </html>

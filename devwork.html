@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Selected development, product UX, and growth projects by Anthony DiMeo.">
+    <meta name="theme-color" content="#070a0f">
+    <title>Dev Work | Anthony DiMeo</title>
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+</head>
+<body data-page="work">
+    <div id="nav-placeholder"></div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <div class="ambient-scene" aria-hidden="true">
+        <div class="ambient-grid parallax-layer" data-depth="0.035"></div>
+        <div class="ambient-orb ambient-orb--one parallax-layer" data-depth="0.08"></div>
+        <div class="ambient-orb ambient-orb--two parallax-layer" data-depth="-0.045"></div>
+    </div>
+<!--
+    <header class="site-header">
+        <nav class="navbar shell" aria-label="Primary navigation">
+            <a class="logo" href="index.html#home" aria-label="Anthony DiMeo home">
+                <span class="logo-mark" aria-hidden="true">AD</span>
+                <span class="logo-copy">Anthony DiMeo<small>CSM · DEV</small></span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+                <span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#impact">Impact</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a class="is-active" href="dev-work.html">Dev Work</a></li>
+                <li><a class="nav-cta" href="index.html#contact">Let’s talk</a></li>
+            </ul>
+        </nav>
+    </header>
+-->
+    <main id="main-content">
+        <section class="dev-hero shell">
+            <div class="dev-hero__copy" data-reveal>
+                <a class="back-link" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to home</a>
+                <p class="eyebrow"><span></span> Selected work / 2026</p>
+                <h1>Projects built where <em>customer insight meets code.</em></h1>
+                <p>I approach development as a business tool: understand the friction, design the right path, build thoughtfully, and measure what changes.</p>
+            </div>
+
+            <section class="dev-console" data-reveal data-reveal-delay="140" aria-label="Project disciplines">
+                <div class="console-bar"><span></span><span></span><span></span><small>anthony.dev / work</small></div>
+                <div class="console-body">
+                    <p><span>01</span> Development <b>HTML · CSS · JS · Node</b></p>
+                    <p><span>02</span> Product UX <b>Research · UI · Analytics</b></p>
+                    <p><span>03</span> Growth <b>SEO · GEO · Conversion</b></p>
+                    <div class="console-status"><i></i> Selected projects loaded</div>
+                </div>
+            </section>
+        </section>
+
+        <section class="project-section shell" aria-labelledby="project-heading">
+            <div class="project-toolbar" data-reveal>
+                <div>
+                    <p class="eyebrow"><span></span> Project index</p>
+                    <h2 id="project-heading">Explore the work</h2>
+                </div>
+                <div class="project-filters" role="group" aria-label="Filter projects">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button class="filter-button" type="button" data-filter="development" aria-pressed="false">Development</button>
+                    <button class="filter-button" type="button" data-filter="product" aria-pressed="false">Product UX</button>
+                    <button class="filter-button" type="button" data-filter="growth" aria-pressed="false">Growth</button>
+                </div>
+            </div>
+
+            <div class="project-index">
+                <article class="work-card work-card--featured spotlight-card" id="development" data-category="development" data-reveal
+                         data-title="Stripe Node.js Store"
+                         data-type="Full-stack development"
+                         data-challenge="Create a clean e-commerce foundation that can support secure payments without making the checkout experience feel heavy."
+                         data-approach="Designed the storefront flow around a focused product journey, Node.js services, Stripe payment processing, and MongoDB-backed data."
+                         data-outcome="A scalable commerce concept that demonstrates API integration, server-side thinking, and a conversion-conscious front end.">
+                    <div class="work-visual work-visual--commerce" aria-hidden="true">
+                        <div class="mock-browser">
+                            <div class="mock-browser__bar"><i></i><i></i><i></i><span>secure.checkout</span></div>
+                            <div class="mock-store">
+                                <div class="mock-store__image"><span>AD</span></div>
+                                <div class="mock-store__copy"><i></i><i></i><i></i><span>$64.00 · Checkout</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <div class="work-meta"><span>01 / Development</span><strong>Featured build</strong></div>
+                        <h3>Stripe Node.js Store</h3>
+                        <p>A modern e-commerce concept built around a clean purchasing flow, Stripe API integration, and a scalable Node.js foundation.</p>
+                        <ul class="tag-list"><li>Node.js</li><li>Stripe API</li><li>MongoDB</li><li>Responsive UI</li></ul>
+                        <div class="work-actions">
+                            <button class="text-link case-study-button" type="button">View case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                            <a href="https://github.com/AnthonyDDev" target="_blank" rel="noreferrer">GitHub profile <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card spotlight-card" id="product" data-category="product" data-reveal
+                         data-title="Mobile Lead Experience"
+                         data-type="Product UX + front-end prototype"
+                         data-challenge="Customers were losing mobile lead opportunities because the existing interface did not match real user behavior and lacked clear analytics events."
+                         data-approach="Collected customer evidence, mapped the friction, designed and coded a working solution, then partnered with Product and Engineering to bring it into planning."
+                         data-outcome="The released interaction increased mobile lead activity by 347% and created a stronger measurement foundation.">
+                    <div class="work-visual work-visual--mobile" aria-hidden="true">
+                        <div class="mock-phone"><span class="mock-phone__speaker"></span><div class="mock-phone__screen"><b>Find your next vehicle</b><i></i><i></i><span>Connect now</span></div></div>
+                        <strong class="visual-metric">+347%<small>mobile leads</small></strong>
+                    </div>
+                    <div class="work-content">
+                        <div class="work-meta"><span>02 / Product UX</span><strong>Measured impact</strong></div>
+                        <h3>Mobile Lead Experience</h3>
+                        <p>A customer-led interface improvement taken from field insight to working prototype and production roadmap.</p>
+                        <ul class="tag-list"><li>UI/UX</li><li>JavaScript</li><li>GA4 events</li><li>Product strategy</li></ul>
+                        <div class="work-actions"><button class="text-link case-study-button" type="button">View case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+                    </div>
+                </article>
+
+                <article class="work-card spotlight-card" data-category="product growth" data-reveal
+                         data-title="AI Search Product Growth"
+                         data-type="Product success + go-to-market enablement"
+                         data-challenge="An emerging AI-search product needed a repeatable customer launch motion, clearer enablement, and stronger adoption signals."
+                         data-approach="Built launch workflows, onboarding guidance, prompt strategy, and feedback loops across customers, Sales, Product, and Success."
+                         data-outcome="Supported growth from roughly $150K–$187K to approximately $450K in monthly recurring revenue and created training that improved sales performance.">
+                    <div class="work-visual work-visual--ai" aria-hidden="true">
+                        <div class="signal-field"><i></i><i></i><i></i><i></i><span>AI visibility</span></div>
+                        <div class="signal-chart"><i></i><i></i><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="work-content">
+                        <div class="work-meta"><span>03 / Product + Growth</span><strong>Scale</strong></div>
+                        <h3>AI Search Product Growth</h3>
+                        <p>Launch strategy, adoption systems, enablement, and feedback loops for an emerging AI-search visibility platform.</p>
+                        <ul class="tag-list"><li>AI search</li><li>Product success</li><li>Enablement</li><li>GTM</li></ul>
+                        <div class="work-actions"><button class="text-link case-study-button" type="button">View case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+                    </div>
+                </article>
+
+                <article class="work-card spotlight-card" id="growth" data-category="growth" data-reveal
+                         data-title="Search Visibility Portfolio"
+                         data-type="SEO + GEO strategy"
+                         data-challenge="Multi-location businesses needed stronger search relevance, cleaner on-page signals, and a strategy for visibility inside AI-generated answers."
+                         data-approach="Combined technical SEO, content intent, local relevance, Search Console analysis, and AI prompt monitoring into an accountable optimization process."
+                         data-outcome="A portfolio approach that connects traditional organic performance with emerging GEO and AIO visibility signals.">
+                    <div class="work-visual work-visual--search" aria-hidden="true">
+                        <div class="search-window"><span><i class="fa-solid fa-magnifying-glass"></i> best experience near me</span><div><i></i><i></i><i></i></div></div>
+                    </div>
+                    <div class="work-content">
+                        <div class="work-meta"><span>04 / Growth</span><strong>Portfolio</strong></div>
+                        <h3>Search Visibility Portfolio</h3>
+                        <p>Technical SEO, content optimization, local search, and AI-search monitoring designed around discoverability and conversion.</p>
+                        <ul class="tag-list"><li>SEO</li><li>GEO / AIO</li><li>Search Console</li><li>Analytics</li></ul>
+                        <div class="work-actions">
+                            <button class="text-link case-study-button" type="button">View case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                            <a href="https://www.toyotasouth.com/" target="_blank" rel="noreferrer">Example <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card spotlight-card" data-category="product growth" data-reveal
+                         data-title="Behavioral Campaign System"
+                         data-type="UI/UX + campaign design"
+                         data-challenge="Campaign creative needed to stay on-brand while responding to different customer behaviors, placements, and points in the buying journey."
+                         data-approach="Developed repeatable creative structures, clear CTA hierarchy, responsive formats, and audience-aware messaging for high-volume automotive campaigns."
+                         data-outcome="A more consistent production system that balances brand, speed, readability, and behavioral relevance across placements.">
+                    <div class="work-visual work-visual--campaign" aria-hidden="true">
+                        <div class="campaign-stack"><div><span>VIEW INVENTORY</span></div><div><span>VALUE YOUR TRADE</span></div><div><span>GET STARTED</span></div></div>
+                    </div>
+                    <div class="work-content">
+                        <div class="work-meta"><span>05 / Experience Design</span><strong>Design system</strong></div>
+                        <h3>Behavioral Campaign System</h3>
+                        <p>A modular design and messaging approach for responsive automotive campaigns and targeted customer journeys.</p>
+                        <ul class="tag-list"><li>UI/UX</li><li>Design systems</li><li>Behavioral targeting</li><li>CRO</li></ul>
+                        <div class="work-actions"><button class="text-link case-study-button" type="button">View case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+                    </div>
+                </article>
+
+                <article class="work-card spotlight-card" data-category="development" data-reveal
+                         data-title="Portfolio Experience System"
+                         data-type="Front-end development"
+                         data-challenge="A multi-disciplinary career story needed to feel cohesive, credible, and memorable without becoming an effects-heavy technology demo."
+                         data-approach="Created a responsive visual system with progressive enhancement, restrained parallax, motion preferences, accessible navigation, filtering, and reusable components."
+                         data-outcome="A faster, clearer portfolio foundation that presents Customer Success, product, growth, and development work as one connected value story.">
+                    <div class="work-visual work-visual--portfolio" aria-hidden="true">
+                        <div class="portfolio-wire"><span></span><div><i></i><i></i></div><b></b></div>
+                    </div>
+                    <div class="work-content">
+                        <div class="work-meta"><span>06 / Development</span><strong>Meta build</strong></div>
+                        <h3>Portfolio Experience System</h3>
+                        <p>This responsive portfolio—built with semantic HTML, modern CSS, and lightweight JavaScript without a framework.</p>
+                        <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accessibility</li></ul>
+                        <div class="work-actions">
+                            <button class="text-link case-study-button" type="button">View case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                            <a href="https://github.com/AnthonyDDev/AnthonyDDev.github.io" target="_blank" rel="noreferrer">Repository <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact-section">
+            <div class="contact-panel shell" data-reveal>
+                <div>
+                    <p class="eyebrow"><span></span> Have a project in mind?</p>
+                    <h2>Let’s turn the complicated part into a clear next step.</h2>
+                </div>
+                <div class="contact-actions"><a class="button button--primary" href="mailto:adimeocosmo@gmail.com">Start a conversation <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></a></div>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title">
+        <button class="dialog-close" type="button" aria-label="Close case study"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <p class="eyebrow"><span></span> <b id="case-type">Case study</b></p>
+        <h2 id="case-title">Project title</h2>
+        <div class="case-grid">
+            <section><small>01 / Challenge</small><p id="case-challenge"></p></section>
+            <section><small>02 / Approach</small><p id="case-approach"></p></section>
+            <section><small>03 / Outcome</small><p id="case-outcome"></p></section>
+        </div>
+    </dialog>
+
+    <footer class="site-footer shell">
+        <a class="logo logo--footer" href="index.html"><span class="logo-mark" aria-hidden="true">AD</span></a>
+        <p>Customer clarity. Product momentum. Technical execution.</p>
+        <p>© <span data-current-year>2026</span> Anthony DiMeo</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
