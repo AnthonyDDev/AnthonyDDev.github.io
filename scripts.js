@@ -1,3 +1,43 @@
+const navHTML = `
+<header class="site-header">
+    <nav class="navbar shell" aria-label="Primary navigation">
+        <a class="logo" href="/index.html#home" aria-label="Anthony DiMeo home">
+            <span class="logo-mark" aria-hidden="true">AD</span>
+            <span class="logo-copy">
+                Anthony DiMeo
+                <small>CSM · DEV</small>
+            </span>
+        </a>
+
+        <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+            aria-label="Open navigation"
+        >
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="/index.html#home">Home</a></li>
+            <li><a href="/devwork.html">Dev Work</a></li>
+            <li>
+                <a class="nav-cta" href="/index.html#contact">
+                    Let’s talk
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+`;
+
+const navPlaceholder = document.getElementById("nav-placeholder");
+
+if (navPlaceholder) {
+    navPlaceholder.innerHTML = navHTML;
+}
 (() => {
     "use strict";
 
@@ -211,28 +251,3 @@
         element.textContent = String(new Date().getFullYear());
     });
 })();
-document.addEventListener("DOMContentLoaded", () => {
-    const navHTML = `
-       <header class="site-header">
-        <nav class="navbar shell" aria-label="Primary navigation">
-            <a class="logo" href="index.html#home" aria-label="Anthony DiMeo home">
-                <span class="logo-mark" aria-hidden="true">AD</span>
-                <span class="logo-copy">Anthony DiMeo<small>CSM · DEV</small></span>
-            </a>
-
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
-                <span></span><span></span>
-            </button>
-
-            <ul class="nav-links" id="nav-links">
-                <li><a class="is-active" href="index.html#home">Home</a></li>
-                
-                <li><a href="devwork.html">Dev Work</a></li>
-                <a class="nav-cta" href="index.html#contact">Let’s talk</a>
-            </ul>
-        </nav>
-    </header>
-    `;
-    document.getElementById("nav-placeholder").innerHTML = navHTML;
-});
-
