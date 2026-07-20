@@ -228,7 +228,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <li><a class="is-active" href="index.html#home">Home</a></li>
                 
                 <li><a href="devwork.html">Dev Work</a></li>
-                <li><a class="nav-cta" href="#contact">Let’s talk</a></li>
+                <a class="nav-cta" href="index.html#contact">Let’s talk</a>
             </ul>
         </nav>
     </header>
